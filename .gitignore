@@ -32,6 +32,11 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+.env.local
+
+# local agent / mcp config
+.agents/mcp_config.json
+.agents/
 
 # vercel
 .vercel
